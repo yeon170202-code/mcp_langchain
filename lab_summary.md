@@ -1,0 +1,3 @@
+# Lab Summary: Using MCP in LangChain
+
+In this lab, I learned that the Model Context Protocol (MCP) acts like a "universal translator" for AI. Usually, if you want an AI to talk to a new system, you have to write a lot of custom, complicated code specifically for that one system. With MCP, you just plug the AI into a standardized "socket," and it can immediately understand and use the tools provided. While writing direct code for an API might be slightly faster or give you more "nitty-gritty" control, MCP is much better because it saves time and makes it incredibly easy to add new features later. It allows me to focus on building a helpful agent rather than getting stuck in the weeds of technical setup.
